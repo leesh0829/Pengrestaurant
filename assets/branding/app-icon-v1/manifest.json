@@ -1,0 +1,49 @@
+{
+  "project": "Pengrestaurant",
+  "version": 1,
+  "generator": "OpenAI built-in imagegen",
+  "prompt": "Use case: logo-brand. Asset type: final production square app icon, one icon only. Style: beautifully crafted modern app icon, crisp bold illustrated shapes, subtle sculptural depth, restrained soft lighting, high contrast, clean silhouette readable at 32 pixels, polished indie software identity. Composition: square 1:1 canvas, fully opaque colored background filling the entire canvas edge to edge, center the main emblem inside the middle 72 percent, generous consistent safe margin, no outer frame, no presentation mockup. No lettering, no words, no watermark, no tiny details, no collage, no multiple icons. Project context: Pengrestaurant. Subject: a single warm ivory plate inside a coral map-location pin with a tiny fork-shaped detail, representing a personal map of favorite restaurants, clear simple appetizing silhouette. Palette: deep burgundy background, coral location pin, warm ivory plate and subtle golden accent.",
+  "scope": "Branding artwork only; no application configuration or runtime changes.",
+  "files": [
+    {
+      "file": "apple-touch-icon.png",
+      "sha256": "ec5f4b46a621b18e87c9428fabd681707473bac03ec1482315dca1ba390285a3"
+    },
+    {
+      "file": "icon-16.png",
+      "sha256": "a203df5fb6b66fc5fbf1a4ecacff09ee9c77522fad772dc3a6d0d0965fd257bf"
+    },
+    {
+      "file": "icon-192.png",
+      "sha256": "4acc24e9d554506364e48ae63acd286339ddf228a022abd201557dcdc3266dca"
+    },
+    {
+      "file": "icon-256.png",
+      "sha256": "b4def9044c9ebd8c5357756ee923eac15a5c6223327bde15076cc7570d4ff482"
+    },
+    {
+      "file": "icon-32.png",
+      "sha256": "038fabb1a4e7cf8596e6dea7b1b4c2d69f4bdec09f6094056042fa352db727a9"
+    },
+    {
+      "file": "icon-512.png",
+      "sha256": "d0cb2f15a365884d9d5895fe91fa5e5260ed77fffa260508dd8ba7eca488cc7c"
+    },
+    {
+      "file": "icon-64.png",
+      "sha256": "e33d6ac49dbb087a73498f307896e7ab7e3579a0008c8f4bc41fbfe970976801"
+    },
+    {
+      "file": "icon.ico",
+      "sha256": "56c08ca46faec8dfa9def72e5bd5f12d950d35e60559833ce890a8304c5e75d9"
+    },
+    {
+      "file": "icon.png",
+      "sha256": "457356245906b30b6134941255311050b7580b7a57d0185d100f5e5eb99bbe0e"
+    },
+    {
+      "file": "source.png",
+      "sha256": "7b043e22daa611ef2b6eaf5d6b5b82ef72c763c2c7f3b9b99f508aa6928aebde"
+    }
+  ]
+}
