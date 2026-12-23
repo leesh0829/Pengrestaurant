@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/branding/app-icon-v1/icon-256.png" alt="Pengrestaurant icon" width="128" height="128" />
+</p>
+
 # Pengrestaurant
 
 내가 다녀온 식당을 지도 위에 별점과 리뷰로 정리하는 개인용 아카이브 앱입니다.
